@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Need for Speed</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      section {
+        padding: 60px 0;
+      }
+    </style>
+  </head>
+  <body class="bg-light text-dark">
+    <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top">
+      <div class="container-xxl">
+        <a class="navbar-brand" href="#intro">
+          <i class="bi bi-speedometer2"></i> Need for Speed
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#main-nav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="main-nav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#packages">Collections</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item ms-2 d-none d-md-inline">
+              <a class="btn btn-secondary btn-lg" href="#packages"
+                >Get Collection</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section id="intro" class="py-5">
+      <div class="container-lg text-center">
+        <h1 class="display-4">Need for Speed</h1>
+        <p class="lead text-muted">
+          From Underground 2 to Unbound — experience the evolution of street
+          racing.
+        </p>
+        <img
+          src="/assets/NFS.png"
+          class="img-fluid rounded my-4"
+          alt="NFS"
+          width="300"
+        />
+        <div>
+          <a href="#packages" class="btn btn-secondary btn-lg"
+            >View Collections</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="bg-light py-5">
+      <div class="container-md text-center">
+        <h2>Studios Behind the Speed</h2>
+        <p class="lead text-muted">NFS through the eras</p>
+
+        <div class="accordion" id="studios">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button"
+                data-bs-toggle="collapse"
+                data-bs-target="#era1"
+              >
+                EA Black Box Era (Underground to Carbon)
+              </button>
+            </h2>
+            <div
+              id="era1"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#studios"
+            >
+              <div class="accordion-body">
+                EA Black Box defined the golden age of NFS — Underground 2, Most
+                Wanted (2005), and Carbon.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                data-bs-toggle="collapse"
+                data-bs-target="#era2"
+              >
+                Ghost Games & Criterion Era (2015–Unbound)
+              </button>
+            </h2>
+            <div
+              id="era2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#studios"
+            >
+              <div class="accordion-body">
+                Criterion and Ghost Games brought cinematic visuals and open
+                worlds — Heat, Unbound, Payback and NFS 2015.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="packages" class="py-5">
+      <div class="container-lg text-center">
+        <h2>Collections</h2>
+        <p class="lead">Pick by era</p>
+
+        <div class="row my-5 g-4 justify-content-center">
+          <div class="col-md-6 col-lg-4">
+            <div class="card">
+              <div class="card-body">
+                <h4 class="card-title">Classic BlackBox Era</h4>
+                <p class="card-text">
+                  Includes: Underground 2, Most Wanted (2005), Carbon.
+                </p>
+
+                <p>$39.99</p>
+                <a
+                  target="_blank"
+                  href="https://www.ea.com/"
+                  class="btn btn-secondary btn-lg"
+                  >Get Now</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card">
+              <div class="card-body">
+                <h4 class="card-title">Modern Criterion/Ghost Era</h4>
+                <p class="card-text">
+                  Includes: NFS 2015, Payback, Heat, <br />
+                  Unbound.
+                </p>
+
+                <p>$59.99</p>
+                <a
+                  target="_blank"
+                  href="https://www.ea.com/"
+                  class="btn btn-secondary btn-lg"
+                  >Get Now</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="all-games" class="bg-light py-5">
+      <div class="container-lg text-center">
+        <h2>All Need for Speed Games</h2>
+        <p class="lead text-muted">
+          Originally started in <strong>1994</strong>, new titles are still
+          being released every few years.
+        </p>
+
+        <div class="row justify-content-center my-4">
+          <div class="col-md-8">
+            <ul class="list-group text-start">
+              <li class="list-group-item">The Need for Speed (1994)</li>
+              <li class="list-group-item">Need for Speed II (1997)</li>
+              <li class="list-group-item">
+                Need for Speed III: Hot Pursuit (1998)
+              </li>
+              <li class="list-group-item">
+                Need for Speed: High Stakes / Road Challenge (1999)
+              </li>
+              <li class="list-group-item">
+                Need for Speed: Porsche Unleashed (2000)
+              </li>
+              <li class="list-group-item">
+                Need for Speed: Hot Pursuit 2 (2002)
+              </li>
+              <li class="list-group-item">
+                Need for Speed: Underground (2003)
+              </li>
+              <li class="list-group-item">
+                Need for Speed: Underground 2 (2004)
+              </li>
+              <li class="list-group-item">
+                Need for Speed: Most Wanted (2005)
+              </li>
+              <li class="list-group-item">Need for Speed: Carbon (2006)</li>
+              <li class="list-group-item">Need for Speed: ProStreet (2007)</li>
+              <li class="list-group-item">Need for Speed: Undercover (2008)</li>
+              <li class="list-group-item">Need for Speed: Shift (2009)</li>
+              <li class="list-group-item">Need for Speed: Nitro (2009)</li>
+              <li class="list-group-item">Need for Speed: World (2010)</li>
+              <li class="list-group-item">
+                Need for Speed: Hot Pursuit (2010)
+              </li>
+              <li class="list-group-item">
+                Need for Speed: Shift 2 Unleashed (2011)
+              </li>
+              <li class="list-group-item">Need for Speed: The Run (2011)</li>
+              <li class="list-group-item">
+                Need for Speed: Most Wanted (2012)
+              </li>
+              <li class="list-group-item">Need for Speed: Rivals (2013)</li>
+              <li class="list-group-item">Need for Speed (2015)</li>
+              <li class="list-group-item">Need for Speed: Payback (2017)</li>
+              <li class="list-group-item">Need for Speed: Heat (2019)</li>
+              <li class="list-group-item">Need for Speed: Unbound (2022)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="bg-light py-5">
+      <div class="container-lg text-center">
+        <h2>Contact Us</h2>
+        <p class="lead">Questions? Send us a message.</p>
+
+        <form class="mx-auto" style="max-width: 500px">
+          <div class="mb-3">
+            <input
+              type="email"
+              class="form-control"
+              id="email"
+              placeholder="Your email"
+            />
+          </div>
+          <div class="mb-3">
+            <textarea
+              class="form-control"
+              id="message"
+              rows="4"
+              placeholder="Your message"
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-secondary btn-lg">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
